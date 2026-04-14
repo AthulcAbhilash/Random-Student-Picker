@@ -1,0 +1,134 @@
+body {
+    margin: 0;
+    font-family: "Segoe UI", sans-serif;
+    background: linear-gradient(135deg, #244a73, #1f4f82);
+    color: white;
+    height: 100vh;
+}
+
+.layout {
+    display: flex;
+    height: 100vh;
+    align-items: center;
+}
+
+.left-panel {
+    width: 350px;
+    margin-left: 80px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.logo {
+    height: 120px;
+    margin-bottom: 10px;
+}
+
+h1 {
+    font-size: 28px;
+    margin-bottom: 30px;
+}
+
+.control-panel {
+    background: white;
+    color: #333;
+    padding: 30px;
+    border-radius: 10px;
+    text-align: center;
+    width: 100%;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+label {
+    font-size: 16px;
+    display: block;
+    margin-bottom: 10px;
+}
+
+input {
+    padding: 10px;
+    font-size: 16px;
+    width: 80px;
+    text-align: center;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+.buttons {
+    margin-top: 20px;
+}
+
+button {
+    padding: 10px 22px;
+    margin: 8px;
+    border: none;
+    border-radius: 6px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.25s;
+}
+
+.pick-btn {
+    background: #c62828;
+    color: white;
+}
+
+.pick-btn:hover {
+    background: #e53935;
+    transform: scale(1.05);
+}
+
+.reset-btn {
+    background: #1565c0;
+    color: white;
+}
+
+.reset-btn:hover {
+    background: #1976d2;
+    transform: scale(1.05);
+}
+
+.right-panel {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 40px;
+}
+
+.results {
+    text-align: center;
+    width: 500px;
+}
+
+.results h2 {
+    font-size: 34px;
+    margin-bottom: 30px;
+}
+
+.student-card {
+    background: white;
+    color: #c62828;
+    padding: 18px;
+    margin: 14px 0;
+    width: 100%;
+    border-radius: 10px;
+    font-size: 28px;
+    font-weight: bold;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25);
+    animation: fadeIn 0.5s ease;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

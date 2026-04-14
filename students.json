@@ -1,0 +1,50 @@
+{
+  "A": [
+    {"name":"Arjun Nair","gender":"M"},
+    {"name":"Rahul Menon","gender":"M"},
+    {"name":"Neha Pillai","gender":"F"},
+    {"name":"Anjali Varma","gender":"F"},
+    {"name":"Rohan Das","gender":"M"},
+    {"name":"Sneha Krishnan","gender":"F"},
+    {"name":"Kiran Joseph","gender":"M"},
+    {"name":"Meera S","gender":"F"},
+    {"name":"Aditya Kumar","gender":"M"},
+    {"name":"Divya R","gender":"F"}
+  ],
+  "B": [
+    {"name":"Vishnu Raj","gender":"M"},
+    {"name":"Sanjana Nair","gender":"F"},
+    {"name":"Akash P","gender":"M"},
+    {"name":"Fathima Noor","gender":"F"},
+    {"name":"Harsha V","gender":"M"},
+    {"name":"Aisha Rahman","gender":"F"},
+    {"name":"Nikhil B","gender":"M"},
+    {"name":"Gayathri S","gender":"F"},
+    {"name":"Abhinav K","gender":"M"},
+    {"name":"Hiba K","gender":"F"}
+  ],
+  "C": [
+    {"name":"Joel Thomas","gender":"M"},
+    {"name":"Maria Joseph","gender":"F"},
+    {"name":"Aravind S","gender":"M"},
+    {"name":"Lakshmi N","gender":"F"},
+    {"name":"Kevin Paul","gender":"M"},
+    {"name":"Anu Mol","gender":"F"},
+    {"name":"Rakesh V","gender":"M"},
+    {"name":"Nandana P","gender":"F"},
+    {"name":"Sidharth M","gender":"M"},
+    {"name":"Amritha K","gender":"F"}
+  ],
+  "D": [
+    {"name":"Samuel John","gender":"M"},
+    {"name":"Aleena Thomas","gender":"F"},
+    {"name":"Deepak R","gender":"M"},
+    {"name":"Nimisha S","gender":"F"},
+    {"name":"Arjun B","gender":"M"},
+    {"name":"Farzana K","gender":"F"},
+    {"name":"Naveen P","gender":"M"},
+    {"name":"Pooja R","gender":"F"},
+    {"name":"Ajmal K","gender":"M"},
+    {"name":"Shreya N","gender":"F"}
+  ]
+}

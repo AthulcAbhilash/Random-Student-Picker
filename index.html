@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Random Student Picker</title>
+    <link rel="icon" type="image/png" href="logo.png">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="layout">
+        <div class="left-panel">
+            <div class="header-logo">
+                <img src="logo.png" class="logo">
+                <h1>Random Picker</h1>
+            </div>
+            <div class="control-panel">
+                <label>Number of Students</label>
+                <input type="number" id="count" value="3" min="1">
+                <br><br>
+                <label>Select Type</label>
+                <select id="gender">
+                    <option value="ALL">All Students</option>
+                    <option value="M">Only Boys</option>
+                    <option value="F">Only Girls</option>
+                </select>
+                <div class="buttons">
+                    <button class="pick-btn" onclick="pickStudents()">Pick Students</button>
+                    <button class="reset-btn" onclick="resetPool()">Reset Pool</button>
+                </div>
+            </div>
+        </div>
+        <div class="right-panel">
+            <div id="result" class="results">
+                <h2>Selected Students</h2>
+            </div>
+        </div>
+    </div>
+    <script>
+        async function pickStudents() {
+            let count = document.getElementById("count").value;
+            let gender = document.getElementById("gender").value;
+
+            let response = await fetch("/pick", {
+                method: "POST",
+                headers: { "Content-Type": "application/json" },
+                body: JSON.stringify({
+                    count: parseInt(count),
+                    gender: gender
+                })
+            });
+            let students = await response.json();
+            let html = "<h2>Selected Students</h2>";
+            students.forEach(name => {
+                html += `<div class="student-card">${name}</div>`;
+            });
+            document.getElementById("result").innerHTML = html;
+        }
+        async function resetPool() {
+            await fetch("/reset", { method: "POST" });
+            document.getElementById("result").innerHTML = "<h2>Selected Students</h2>";
+        }
+    </script>
+</body>
+</html>
